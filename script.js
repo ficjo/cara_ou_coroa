@@ -20,9 +20,9 @@ function jogarMoeda(event) {
     }
 
     if (caraOuCoroa === "cara") {
-        moedaImg.src = "/img/cara.png";
+        moedaImg.src = "./img/cara.png";
     } else {
-        moedaImg.src = "/img/coroa.png";
+        moedaImg.src = "./img/coroa.png";
     }
 
     if (event === caraOuCoroa) {
@@ -44,6 +44,7 @@ function jogarMoeda(event) {
     }
 
     pontuacaoMsg.textContent = pontuacao;
+
 
 
 }
