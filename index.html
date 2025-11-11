@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cara ou Coroa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/svg+xml" href="./img/cara.png" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <main class="mt-4">
+        <div class="container flex flex-col justify-center align-center">
+            <h1 class="mb-8 text-center">Cara ou coroa</h1>
+            <p class="text-center mb-8">Jogue a moeda para ver qual o resultado (cara ou coroa)</p>
+    
+            <img src="img/cara.png" alt="Moeda" class="mb-8" id="img-moeda">
+
+            <div class="flex gap-4 justify-center mb-4">
+                <button class="botao-cara" onclick="jogarMoeda('cara')">Cara</button>
+                <button class="botao-coroa" onclick="jogarMoeda('coroa')">Coroa</button>
+            </div>
+        </div>
+        <div class="container bg-cinza p-8 rounded mb-4 score" id="score-box">
+            <p class="text-center mb-1">SCORE</p>
+            <p class="text-center">Para cada acerto <strong>+ 10</strong>, cada erro <strong>- 10</strong></p>
+            <h1 id="pontuacao" class="text-center mt-4"></h1>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

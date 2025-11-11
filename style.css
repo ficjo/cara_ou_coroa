@@ -1,0 +1,155 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: "Inter", sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    background-color: #232323;
+    min-height: 100vh;
+}
+
+main {
+    max-width: 800px;
+    margin: auto;
+    color: #fff;
+}
+
+img {
+    width: 150px;
+    height: 150px;
+}
+
+button {
+    padding: 0.875rem 3rem;
+    font-weight: 700;
+    text-align: center;
+    color: #fff;
+    background: none;
+    border:none;
+    opacity:0.85;
+    transition: 1s opacity;
+}
+
+button:hover{
+    opacity: 1;
+    cursor: pointer;
+    transition: 1s opacity;
+}
+
+.botao-cara {
+    background-color: #1c7ed6;;
+}
+
+.botao-coroa {
+    background-color: #dc3545;
+}
+
+.bg-cinza {
+    background-color: #2e2e2e;
+}
+
+.borda-vermelha {
+    border: 3px solid #DC3545;
+}
+
+.borda-azul {
+    border: 3px solid #1C7ED6;
+}
+
+.texto-vermelho {
+    color: #DC3545;
+}
+
+.texto-azul {
+    color: #1C7ED6;
+}
+
+.pontuacao {
+    font-size: 4rem;
+    font-weight: bold;
+}
+
+.score {
+    width: 70%;
+    margin: auto;
+}
+
+p,span{
+    font-size: 1rem;
+    font-weight: 400;
+}
+
+.mb-1{
+    margin-bottom: 0.5rem;
+}
+
+.mb-4{
+    margin-bottom: 2rem;
+}
+
+.mb-8{
+    margin-bottom: 4rem;
+}
+
+.mt-4 {
+    margin-top: 2rem;
+}
+
+.p-1{
+    padding: 0.5rem;
+}
+
+.p-2{
+    padding: 1rem;
+}
+
+.p-4{
+    padding:2rem;
+}
+
+.p-8{
+    padding: 4rem;
+}
+
+.gap-4{
+    gap: 2rem;
+}
+
+.block{
+    display: block;
+}
+
+.flex{
+    display: flex;
+}
+
+.flex-col{
+    flex-direction: column;
+}
+
+.flex-around{
+    justify-content: space-around;
+}
+
+.justify-center{
+    justify-content: center;
+}
+
+.align-center {
+    align-items: center;
+}
+
+.text-center{
+    text-align: center;
+}
+
+.rounded{
+    border-radius: 1rem;
+}
+
+.sm-rounded{
+    border-radius: 0.25rem;
+}
